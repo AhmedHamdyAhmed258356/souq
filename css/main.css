@@ -896,3 +896,9 @@ html.lenis,html.lenis body{height:auto}
   .acc summary{font-size:12px;padding:18px 0}
   .foot__util a,.foot__col a{padding:6px 0;display:inline-block}
 }
+
+/* ---- colourway swap: the main shot cross-fades in place, no jump ---- */
+.gallery__shot--main img.swap{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;
+  transition:opacity .22s var(--ease-out);z-index:2}
+.gallery__shot--main img.swap.in{opacity:1}
+.gallery__shot--main img.out{opacity:0;transition:opacity .22s var(--ease-out)}

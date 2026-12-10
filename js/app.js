@@ -707,11 +707,26 @@ function renderProduct() {
   document.title = p.name + ' — SOUQ';
 
   const shotFor = c => p.colors.find(x => x.name === c) || p.colors[0];
-  const renderGallery = c => {
+  const renderGallery = (c, fade) => {
     const s = shotFor(c);
     const gi = s.img || p.img;
-    $('#gallery').innerHTML = `<div class="gallery__shot gallery__shot--main"><img src="${gi}" srcset="${W400(gi)} 400w, ${gi} 900w" sizes="(max-width:1190px) 92vw, 46vw" alt="${esc(p.name)}${c ? ' in ' + esc(c) : ''}" width="900" height="1125"></div>
-      <div class="gallery__shot gallery__shot--wide"><img src="${s.detail || p.detail}" alt="${esc(p.name)} — detail" loading="lazy"></div>`;
+    const alt = `${esc(p.name)}${c ? ' in ' + esc(c) : ''}`;
+    const g = $('#gallery');
+    const shot = g.querySelector('.gallery__shot--main');
+    const cur = shot ? shot.querySelector('img') : null;
+    if (!fade || !cur) {
+      g.innerHTML = `<div class="gallery__shot gallery__shot--main"><img src="${gi}" srcset="${W400(gi)} 400w, ${gi} 900w" sizes="(max-width:1190px) 92vw, 46vw" alt="${alt}" width="900" height="1125"></div>`;
+      return;
+    }
+    if (cur.getAttribute('src') === gi) return;
+    const next = document.createElement('img');
+    next.className = 'swap'; next.alt = alt; next.width = 900; next.height = 1125;
+    next.sizes = '(max-width:1190px) 92vw, 46vw';
+    next.setAttribute('srcset', `${W400(gi)} 400w, ${gi} 900w`);
+    next.src = gi;
+    shot.appendChild(next);
+    requestAnimationFrame(() => { next.classList.add('in'); cur.classList.add('out'); });
+    setTimeout(() => { cur.remove(); next.classList.remove('swap', 'in'); }, 240);
   };
   renderGallery(p.colors[0].name);
   $('#crumb').innerHTML = `<a href="index.html">Home</a> <span>/</span> <a href="shop.html?c=${p.cat}">${CAT_LABEL[p.cat]}</a> <span>/</span> <span style="color:var(--ink)">${esc(p.name)}</span>`;
@@ -738,7 +753,7 @@ function renderProduct() {
     color = b.dataset.color;
     $$('#swatches .swatch').forEach(s => s.classList.toggle('on', s === b));
     $('#colorLabel').textContent = color;
-    renderGallery(color);
+    renderGallery(color, true);
   });
   const gal = $('#gallery');
   if (gal) {
