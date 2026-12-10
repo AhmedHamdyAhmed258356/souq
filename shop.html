@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — SOUQ</title>
+<meta name="description" content="Every object in the SOUQ catalogue: apparel, footwear, bags, fragrance, tech and living.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOUQ">
+<meta property="og:title" content="Shop — SOUQ">
+<meta property="og:description" content="Apparel, footwear, bags, fragrance, tech and living. 85 objects, six departments, one bag.">
+<meta property="og:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta name="theme-color" content="#0B0B0A">
+<link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="shop">
+
+<div class="grain" aria-hidden="true"></div>
+
+<main>
+  <section class="shop-head wrap">
+    <div class="eyebrow" id="shopEyebrow">Catalog · 85 objects</div>
+    <h1 id="shopTitle">Everything<em id="shopSub">six departments, one bag</em></h1>
+  </section>
+
+  <div class="filters">
+    <div class="wrap filters__in">
+      <div class="chips" id="chips"></div>
+      <div class="filters__right">
+        <select class="select" id="sortSel" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price ↑</option>
+          <option value="price-desc">Price ↓</option>
+          <option value="name">A–Z</option>
+        </select>
+      </div>
+    </div>
+    <div class="wrap facets" id="facets"></div>
+  </div>
+
+  <div class="wrap shop-grid-wrap">
+    <div class="count-line"><span id="count"></span><span>Prices in EGP</span></div>
+    <div class="grid" id="shopGrid"></div>
+  </div>
+</main>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/motion.js" defer></script>
+</body>
+</html>

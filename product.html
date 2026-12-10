@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product — SOUQ</title>
+<meta name="description" content="SOUQ product detail: photography, colourways, sizes and price.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOUQ">
+<meta property="og:title" content="Product — SOUQ">
+<meta property="og:description" content="Apparel, footwear, bags, fragrance, tech and living. 85 objects, six departments, one bag.">
+<meta property="og:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta name="theme-color" content="#0B0B0A">
+<link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="product">
+
+<div class="grain" aria-hidden="true"></div>
+
+<main class="pdp">
+  <div class="wrap">
+    <div class="crumb" id="crumb"></div>
+    <div class="pdp__grid">
+      <div class="gallery" id="gallery"></div>
+      <div class="pdp__info">
+        <div class="pdp__cat" id="pdpCat"></div>
+        <h1 class="pdp__title" id="pdpTitle"></h1>
+        <div class="pdp__price" id="pdpPrice"></div>
+        <p class="pdp__desc" id="pdpDesc"></p>
+
+        <div class="opt">
+          <div class="opt__label">Colour <b id="colorLabel"></b></div>
+          <div class="swatches" id="swatches"></div>
+        </div>
+        <div class="opt">
+          <div class="opt__label">Size <b id="sizeLabel"></b></div>
+          <div class="sizes" id="sizes"></div>
+        </div>
+
+        <div class="opt">
+          <div class="opt__label">Quantity</div>
+          <div class="qty qty--pdp" id="pdpQty"><button type="button" data-pq="-1" aria-label="One less">−</button><span id="pdpQtyVal">1</span><button type="button" data-pq="1" aria-label="One more">+</button></div>
+        </div>
+
+        <div class="buy-row">
+          <button class="btn btn--solid" id="addBtn"><span>Add to bag</span><span class="arrow">→</span></button>
+        </div>
+
+        <div class="acc">
+          <details open><summary>Details</summary><div class="body" id="detailBody"></div></details>
+          <details><summary>Delivery &amp; returns</summary><div class="body">Free delivery over EGP 3,000, otherwise EGP 75. Returns within 14 days, once checkout and orders exist.</div></details>
+          <details><summary>Size guide</summary><div class="body">Apparel runs true to size with a relaxed body. Footwear uses EU sizing. Tech lists storage variants instead of sizes.</div></details>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap pdp-related">
+    <div class="sec__head">
+      <div>
+        <div class="eyebrow">Same department</div>
+        <h2 class="lines" data-lines style="font-family:var(--display);text-transform:uppercase;font-size:clamp(30px,5vw,72px);line-height:.86"><span class="ln"><span>More like</span></span><span class="ln"><span><em>this</em></span></span></h2>
+      </div>
+      <a class="link" href="shop.html">All objects <span class="arrow">→</span></a>
+    </div>
+    <div class="grid" id="related"></div>
+  </section>
+</main>
+
+<div class="pdp-sticky" id="pdpSticky">
+  <div><div class="t" id="stickyName"></div><div class="p" id="stickyPrice"></div></div>
+  <button class="btn btn--solid" id="stickyAdd"><span>Add to bag</span></button>
+</div>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/motion.js" defer></script>
+</body>
+</html>

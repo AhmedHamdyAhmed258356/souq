@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOUQ — The everything store</title>
+<meta name="description" content="SOUQ is a Cairo catalogue of eighty-five objects across six departments, photographed on one warm ground.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/entry.css">
+</head>
+<body class="entry-body">
+<div class="grain" aria-hidden="true"></div>
+<div class="vig" aria-hidden="true"></div>
+
+<header class="enav">
+  <a class="enav__mark display" href="index.html">SOUQ<sup>EG</sup></a>
+  <div class="enav__right">
+    <button class="enav__menu mono" id="menuBtn" type="button" aria-expanded="false" aria-controls="emenu">Menu</button>
+    <a class="epill" href="shop.html">Open store <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<div class="emenu" id="emenu" aria-hidden="true">
+  <div class="emenu__top">
+    <span class="mono emenu__label">Index</span>
+    <button class="emenu__close mono" id="menuClose" type="button">Close</button>
+  </div>
+  <nav class="emenu__nav" aria-label="Site">
+    <a href="shop.html"><span class="emenu__num mono">01</span><span class="emenu__word display">Catalogue</span></a>
+    <a href="#story"><span class="emenu__num mono">02</span><span class="emenu__word display">The story</span></a>
+    <a href="#depts"><span class="emenu__num mono">03</span><span class="emenu__word display">Departments</span></a>
+    <a href="credits.html"><span class="emenu__num mono">04</span><span class="emenu__word display">Credits</span></a>
+  </nav>
+  <div class="emenu__foot mono">
+    <span>Cairo, Egypt</span>
+    <span>85 objects · 6 departments</span>
+    <span>Prices in EGP</span>
+  </div>
+</div>
+
+<main id="entry">
+  <section class="ehero" id="hero">
+    <div class="ehero__scene" aria-hidden="true">
+      <video class="scene__film" id="entryFilm" muted loop playsinline preload="none"
+        poster="assets/video/fennec-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+      <div class="scene" id="scene">
+        <img src="assets/img/chrome-runner.webp" alt="" data-frame="0">
+        <img src="assets/img/city-backpack.webp" alt="" data-frame="1">
+        <img src="assets/img/compact-camera.webp" alt="" data-frame="2">
+        <img src="assets/img/cuff-bracelet.webp" alt="" data-frame="3">
+        <img src="assets/img/mini-shoulder-bag.webp" alt="" data-frame="4">
+        <img src="assets/img/bracelet-watch.webp" alt="" data-frame="5">
+      </div>
+    </div>
+    <div class="ehero__grid wrap">
+      <div class="ehero__type">
+        <div class="eyebrow anim" data-anim="1">Cairo · 2026</div>
+        <h1 class="wordmark display" data-split>Souq</h1>
+        <p class="ehero__lead anim" data-anim="3">Eighty-five objects, six departments, one bag. A catalogue of things worth keeping, photographed on one warm ground.</p>
+      </div>
+    </div>
+    <div class="ehero__cue mono" aria-hidden="true">Scroll</div>
+  </section>
+
+  <section class="estart" aria-label="Start here">
+    <div class="estart__head">
+      <span class="mono">Start here</span>
+      <a class="link" href="shop.html">All 85 <span class="arrow">→</span></a>
+    </div>
+    <div class="estart__rail">
+      <a class="estart__card" href="product.html?id=heavyweight-cotton-tee"><img src="assets/img/w400/heavyweight-cotton-tee--black.webp" alt="Heavyweight Cotton Tee" loading="lazy" width="400" height="500"><b>Heavyweight Cotton Tee</b><span>EGP 690</span></a>
+      <a class="estart__card" href="product.html?id=chrome-runner"><img src="assets/img/w400/chrome-runner.webp" alt="Chrome Runner" loading="lazy" width="400" height="500"><b>Chrome Runner</b><span>EGP 3,900</span></a>
+      <a class="estart__card" href="product.html?id=city-backpack"><img src="assets/img/w400/city-backpack.webp" alt="City Backpack" loading="lazy" width="400" height="500"><b>City Backpack</b><span>EGP 2,300</span></a>
+      <a class="estart__card" href="product.html?id=amber-elixir"><img src="assets/img/w400/amber-elixir.webp" alt="Amber Elixir" loading="lazy" width="400" height="500"><b>Amber Elixir</b><span>EGP 3,900</span></a>
+      <a class="estart__card estart__card--more" href="shop.html"><span class="estart__more">Shop<br>all 85<br>→</span></a>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story__pin">
+      <div class="story__panel wrap" data-panel="0">
+        <div class="eyebrow">The catalogue</div>
+        <h2 class="story__head display"><span class="mask"><span>Every object,</span></span><span class="mask"><span>photographed once.</span></span></h2>
+        <p class="story__copy">Eighty-five objects, all shot on the same taupe ground so nothing competes with the thing itself. Forty-nine are studio studies made for this catalogue. The rest are photographs used under licence, each one credited by name.</p>
+      </div>
+      <div class="story__panel wrap" data-panel="1">
+        <div class="eyebrow">The index</div>
+        <h2 class="story__head display"><span class="mask"><span>Six departments,</span></span><span class="mask"><span>one cupboard.</span></span></h2>
+        <p class="story__copy">Apparel, Footwear, Bags &amp; Accessories, Fragrance &amp; Beauty, Tech, Living. Eighty-five objects, every price in EGP, free delivery over EGP 3,000.</p>
+      </div>
+      <div class="story__dashes" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </section>
+
+  <section class="depts" id="depts">
+    <div class="wrap depts__head">
+      <div class="eyebrow">Departments</div>
+      <h2 class="depts__title display">Shop the six</h2>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Departments, draggable">
+      <div class="track__rail" id="rail"></div>
+    </div>
+    <div class="depts__foot wrap">
+      <div class="depts__bar"><span class="depts__fill" id="deptFill"></span></div>
+      <div class="depts__hint mono">Drag or arrow keys</div>
+    </div>
+  </section>
+
+  <section class="gate" id="gate">
+    <div class="wrap gate__inner">
+      <h2 class="gate__title display">Open the store</h2>
+      <a class="gate__btn" href="shop.html">Enter SOUQ <span aria-hidden="true">→</span></a>
+      <p class="gate__note mono">85 objects · 6 departments · prices in EGP · free delivery over EGP 3,000</p>
+    </div>
+  </section>
+
+  <footer class="efoot">
+    <div class="wrap efoot__top">
+      <p class="efoot__line">SOUQ is a Cairo catalogue: everything for the house, the body and the desk, kept in one bag.</p>
+      <nav class="efoot__links" aria-label="Footer">
+        <a href="shop.html">All 85 objects</a>
+        <a href="index.html#index">Departments</a>
+        <a href="credits.html">Photography credits</a>
+        <a href="index.html">Home</a>
+      </nav>
+    </div>
+    <div class="wrap efoot__legal mono">
+      <span>© 2026 SOUQ</span>
+      <span>Cairo, Egypt</span>
+      <span>Prices in EGP</span>
+    </div>
+  </footer>
+</main>
+
+<div class="ebar" id="ebar" aria-hidden="true">
+  <span class="ebar__time mono" id="barTime">Cairo 00:00</span>
+  <span class="ebar__track"><i class="ebar__fill" id="barFill"></i></span>
+  <span class="ebar__where mono" id="barWhere">Entry</span>
+</div>
+<script src="js/entry.js" defer></script>
+</body>
+</html>

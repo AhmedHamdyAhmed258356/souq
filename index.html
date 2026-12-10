@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOUQ — everything, in one bag</title>
+<meta name="description" content="SOUQ is an everything-store for apparel, footwear, bags, fragrance, tech and living. 85 objects, six departments, one bag.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOUQ">
+<meta property="og:title" content="SOUQ — everything, in one bag">
+<meta property="og:description" content="Apparel, footwear, bags, fragrance, tech and living. 85 objects, six departments, one bag.">
+<meta property="og:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://souq-indol.vercel.app/assets/og-image.jpg">
+<meta name="theme-color" content="#0B0B0A">
+<link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InterTight-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="home">
+
+<div class="grain" aria-hidden="true"></div>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mid">
+    <div class="loader__word"><span style="--i:0">S</span><span style="--i:1">O</span><span style="--i:2">U</span><span style="--i:3">Q</span></div>
+  </div>
+  <div>
+    <div class="loader__bar"><i id="loadBar"></i></div>
+    <div class="loader__foot"><span>Opening the market</span><span class="mono" id="loadPct">00</span></div>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="hero__media" id="heroMedia">
+      <img src="assets/img/column-dress.webp" alt="" fetchpriority="high">
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__inner">
+      <div class="hero__top">
+        <div class="eyebrow">Cairo · Egypt</div>
+        <div class="eyebrow">85 objects · 06 departments</div>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line"><span>SOUQ</span></span>
+        <span class="hero__line hero__line--sub"><span>the everything store</span></span>
+      </h1>
+
+      <div class="hero__aside">
+        <span>one catalog,<br>one bag.</span>
+        <small>Cairo · 2026</small>
+      </div>
+
+      <div class="hero__foot">
+        <p class="hero__copy">Clothes, shoes, perfume, bags, phones, furniture. One catalog, six departments, one bag that follows you page to page.</p>
+        <div class="hero__cta">
+          <div class="hero__stats">
+            <div><b>85</b>Objects</div>
+            <div><b>06</b>Departments</div>
+            <div><b>01</b>Bag</div>
+          </div>
+          <a class="btn btn--light" href="shop.html"><span>Open the catalog</span><span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band__track" id="bandTrack">
+      <span>New season</span><span>85 objects</span><span>Free delivery over EGP 3,000</span><span>Cairo · Egypt</span><span>Six departments</span><span>Cairo · 2026</span>
+      <span>New season</span><span>85 objects</span><span>Free delivery over EGP 3,000</span><span>Cairo · Egypt</span><span>Six departments</span><span>Cairo · 2026</span>
+    </div>
+  </div>
+
+  <section class="sec wrap" id="index">
+    <div class="sec__head">
+      <div>
+        <div class="eyebrow rv">The index</div>
+        <h2 class="lines" data-lines><span class="ln"><span>Six</span></span><span class="ln"><span><em>departments</em></span></span></h2>
+      </div>
+      <p class="sec__lead rv">Everything lives in one catalog, sorted into six departments. Pick one and the whole shop re-filters around it.</p>
+    </div>
+    <div class="mosaic" id="catGrid"></div>
+  </section>
+
+  <section class="railsec" id="railSec">
+    <div class="railsec__pin">
+      <div class="railsec__head">
+        <div>
+          <div class="eyebrow" style="color:rgba(241,237,227,.55)">Dropped this week</div>
+          <h2>Just <em>landed</em></h2>
+        </div>
+        <div class="railsec__meta" id="railMeta">08 pieces<br><span style="opacity:.6">scroll to travel →</span></div>
+      </div>
+      <div class="railsec__track" id="railTrack"></div>
+    </div>
+  </section>
+
+  <section class="reel" id="reel" aria-label="The six departments"></section>
+
+  <section class="sec wrap">
+    <div class="split">
+      <div class="split__media zoom" id="splitImg"></div>
+      <div class="split__txt">
+        <div class="eyebrow rv">The idea</div>
+        <h2 class="lines" data-lines style="margin-top:14px"><span class="ln"><span>One bag.</span></span><span class="ln"><span><em>No tabs.</em></span></span></h2>
+        <p class="rv">A hoodie and a phone share the same bag. Every product page carries its own colourways, sizes and details, and the bag follows you across pages, kept in your browser.</p>
+        <div class="stats rv">
+          <div><b data-count="85">0</b><span>Objects</span></div>
+          <div><b data-count="6">0</b><span>Departments</span></div>
+          <div><b data-count="0">0</b><span>Real charges</span></div>
+        </div>
+        <a class="btn rv" href="shop.html"><span>Open the catalog</span><span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="quote">
+    <div class="quote__media" data-parallax="0.14"><img src="assets/img/editorial-trail.webp" alt="" loading="lazy"></div>
+    <div class="quote__in wrap">
+      <div class="eyebrow" style="color:rgba(241,237,227,.55)">The promise</div>
+      <p class="quote__big lines" data-lines><span class="ln"><span>Everything,</span></span><span class="ln"><span>in one <em>bag</em>.</span></span></p>
+      <p class="quote__cap">Six departments · 85 objects · one drawer that follows you page to page</p>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <div class="sec__head">
+      <div>
+        <div class="eyebrow rv">Most wanted</div>
+        <h2 class="lines" data-lines><span class="ln"><span>Best</span></span><span class="ln"><span><em>sellers</em></span></span></h2>
+      </div>
+      <a class="link rv" href="shop.html">Everything <span class="arrow">→</span></a>
+    </div>
+    <div class="grid" id="bestGrid"></div>
+  </section>
+</main>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/motion.js" defer></script>
+</body>
+</html>
